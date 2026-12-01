@@ -1,3 +1,10 @@
+## [3.7.1](https://github.com/hyoaru/hyoaru.github.io/compare/v3.7.0...v3.7.1) (2026-12-01)
+
+
+### Reverts
+
+* Revert "feat: single-page portfolio with anchor navigation" ([b84ab8d](https://github.com/hyoaru/hyoaru.github.io/commit/b84ab8de9c9424890705289619af9088efc75822))
+
 # [3.7.0](https://github.com/hyoaru/hyoaru.github.io/compare/v3.6.5...v3.7.0) (2026-12-01)
 
 
