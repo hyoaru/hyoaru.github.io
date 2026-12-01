@@ -1,3 +1,10 @@
+## [3.6.3](https://github.com/hyoaru/hyoaru.github.io/compare/v3.6.2...v3.6.3) (2026-12-01)
+
+
+### Bug Fixes
+
+* restyle mobile floating action bar ([1c5167b](https://github.com/hyoaru/hyoaru.github.io/commit/1c5167b07379d6726920e1bb0f2de5c24772c74b))
+
 ## [3.6.2](https://github.com/hyoaru/hyoaru.github.io/compare/v3.6.1...v3.6.2) (2026-12-01)
 
 
