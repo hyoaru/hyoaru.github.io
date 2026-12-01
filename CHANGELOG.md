@@ -1,3 +1,10 @@
+# [3.7.0](https://github.com/hyoaru/hyoaru.github.io/compare/v3.6.5...v3.7.0) (2026-12-01)
+
+
+### Features
+
+* single-page portfolio with anchor navigation ([32f2d79](https://github.com/hyoaru/hyoaru.github.io/commit/32f2d7994bae8cb64b973af162b5475724729f9c)), closes [#2](https://github.com/hyoaru/hyoaru.github.io/issues/2)
+
 ## [3.6.5](https://github.com/hyoaru/hyoaru.github.io/compare/v3.6.4...v3.6.5) (2026-12-01)
 
 
