@@ -1,3 +1,10 @@
+## [3.6.2](https://github.com/hyoaru/hyoaru.github.io/compare/v3.6.1...v3.6.2) (2026-12-01)
+
+
+### Bug Fixes
+
+* polish mobile spacing and badge resilience ([a90f3dc](https://github.com/hyoaru/hyoaru.github.io/commit/a90f3dcff1edee9f2ca8555eb5c8247b089bbcfb))
+
 ## [3.6.1](https://github.com/hyoaru/hyoaru.github.io/compare/v3.6.0...v3.6.1) (2026-12-01)
 
 
