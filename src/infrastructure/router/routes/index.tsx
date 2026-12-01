@@ -4,36 +4,25 @@ import {
   RecentExperience,
   Technologies,
 } from "@/infrastructure/components/profile";
-import { SinglePageStack } from "@/infrastructure/components/profile/SinglePageStack";
+import { TAB_IDS, TabbedPanel } from "@/infrastructure/components/ui";
 import { ScrollShadow } from "@heroui/react";
-import { createFileRoute } from "@tanstack/react-router";
-import { useEffect } from "react";
+import { createFileRoute, stripSearchParams } from "@tanstack/react-router";
+import { z } from "zod";
 import { FloatingActionBar, Footer, Header } from "../../components/layout";
 
+const tabSearchSchema = z.object({
+  tab: z.enum(TAB_IDS).catch(TAB_IDS[0]),
+});
+
 export const Route = createFileRoute("/")({
+  validateSearch: tabSearchSchema,
+  search: {
+    middlewares: [stripSearchParams({ tab: "career" })],
+  },
   component: RouteComponent,
 });
 
 function RouteComponent() {
-  useEffect(() => {
-    const params = new URLSearchParams(window.location.search);
-    const tab = params.get("tab");
-    if (!tab) return;
-    const map: Record<string, string> = {
-      career: "experience",
-      certifications: "certifications",
-      projects: "projects",
-      contact: "contact",
-    };
-    const target = map[tab];
-    if (!target) return;
-    params.delete("tab");
-    const qs = params.toString();
-    const next = `${window.location.pathname}${qs ? `?${qs}` : ""}#${target}`;
-    window.history.replaceState(null, "", next);
-    document.getElementById(target)?.scrollIntoView({ behavior: "smooth" });
-  }, []);
-
   return (
     <>
       <div className="pattern-dots absolute flex h-full w-full items-center justify-center">
@@ -56,12 +45,7 @@ function RouteComponent() {
                 <Footer />
               </div>
             </ScrollShadow>
-            <ScrollShadow
-              hideScrollBar
-              className="w-full min-w-0"
-            >
-              <SinglePageStack />
-            </ScrollShadow>
+            <TabbedPanel />
           </div>
         </div>
       </div>
