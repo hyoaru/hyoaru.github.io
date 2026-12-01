@@ -134,7 +134,7 @@
     "summary": "Developed foundational CI/CD Proof of Concepts (PoCs) for hybrid test automation and AI-driven internal tools. Focused on establishing multi-tier gate systems and secure monorepo architectures to enhance code quality and deployment safety.",
     "country": "Philippines",
     "started_at": "2025-02",
-    "ended_at": "2025-04",
+    "ended_at": "2025-03",
     "technologies": [
       "Jenkins",
       "Docker",
@@ -160,8 +160,8 @@
     "title": "Senior Associate Software Quality Engineer",
     "summary": "Architected and engineered the organization’s foundational Quality Engineering platform, moving beyond traditional testing to build a scalable, observability-driven infrastructure. Established standardized automation and performance ecosystems to ensure high-concurrency system reliability.",
     "country": "Philippines",
-    "started_at": "2025-04",
-    "ended_at": "2026-01",
+    "started_at": "2025-03",
+    "ended_at": "2025-12",
     "technologies": [
       "Docker",
       "Nginx",
@@ -215,6 +215,27 @@
       "Engineered an idempotent ingestion pipeline with DynamoDB and SQS to process security findings without duplication.",
       "Implemented decoupled CLI and EventBridge entry points for real-time and manual bulk Security Hub intake.",
       "Automated Jira resolution and squad-based assignment through dynamic ownership rules in the serverless workflow."
+    ]
+  },
+  {
+    "organization": "VC-backed Stealth",
+    "title": "LabVIEW Software Engineer",
+    "summary": "Architecting an automated hydrogen sensor qualification bench on the LabVIEW Actor Framework — commanding sensors over Modbus, sampling alarm and analog outputs through NI-DAQmx, and logging every run for quality assurance.",
+    "country": "United States",
+    "started_at": "2026-06",
+    "ended_at": null,
+    "technologies": [
+      "LabVIEW",
+      "LabVIEW Actor Framework",
+      "Modbus",
+      "NI-DAQmx",
+      "InfluxDB",
+      "Grafana"
+    ],
+    "highlights": [
+      "Architected an automated hydrogen sensor test bench on the LabVIEW Actor Framework, verifying sensor outputs over Modbus and NI-DAQmx with a test session and historian actor per channel.",
+      "Orchestrated each test cycle as a saga over asynchronous event-driven messages, gating comm, gas, and report stages on per-channel results with compensation to idle.",
+      "Instrumented every run end to end with a composite historian recording per-channel readings to InfluxDB, surfaced in Grafana dashboards for QA."
     ]
   }
 ]
