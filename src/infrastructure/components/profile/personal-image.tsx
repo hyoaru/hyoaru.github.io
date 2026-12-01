@@ -17,7 +17,8 @@ export const PersonalImage = ({
         )}
         src={personalImage}
         alt=""
-        loading="lazy"
+        loading="eager"
+        fetchPriority="high"
         decoding="async"
       />
 
