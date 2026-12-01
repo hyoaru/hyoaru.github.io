@@ -1,3 +1,10 @@
+# [3.6.0](https://github.com/hyoaru/hyoaru.github.io/compare/v3.5.6...v3.6.0) (2026-12-01)
+
+
+### Features
+
+* enrich recent commit tile and refine layout accessibility ([0e2caec](https://github.com/hyoaru/hyoaru.github.io/commit/0e2caec4cd5b25c0efa8343a0e827791413032ad))
+
 ## [3.5.6](https://github.com/hyoaru/hyoaru.github.io/compare/v3.5.5...v3.5.6) (2026-11-25)
 
 
