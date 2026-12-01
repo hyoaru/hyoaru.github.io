@@ -38,7 +38,7 @@ export const GitActivityCalendar = () => {
   };
 
   return (
-    <div className="relative flex h-full w-max items-center rounded-lg p-3">
+    <div className="relative flex h-full w-max flex-col items-start justify-center rounded-lg p-3">
       <ActivityCalendar
         data={filteredContributions}
         theme={customTheme}
@@ -47,7 +47,7 @@ export const GitActivityCalendar = () => {
         blockSize={10}
         showTotalCount={false}
       />
-      <div className="text-2xs absolute bottom-0 block sm:bottom-4">
+      <div className="text-2xs block pt-2">
         Git contributions from {startDateFormatted} - Present
       </div>
     </div>
