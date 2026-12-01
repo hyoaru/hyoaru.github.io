@@ -1,12 +1,13 @@
 import { cn } from "@heroui/styles";
-import { useSuspenseQuery } from "@tanstack/react-query";
+import { useQuery } from "@tanstack/react-query";
 import axios from "axios";
 
 export const VisitorBadge = ({
   className,
   ...rest
 }: React.ComponentPropsWithoutRef<"p">) => {
-  const { data } = useSuspenseQuery({
+  // Plain useQuery: a dead endpoint renders nothing instead of an error tile.
+  const { data } = useQuery({
     queryKey: ["visitors"],
     queryFn: async () => {
       const { data } = await axios.get(
@@ -27,7 +28,11 @@ export const VisitorBadge = ({
         throw new Error("Unable to extract visitor count from response");
       }
     },
+    staleTime: 60 * 60 * 1000,
+    retry: 1,
   });
+
+  if (data == null) return null;
 
   return (
     <p className={cn("space-x-1 font-mono text-xs", className)} {...rest}>

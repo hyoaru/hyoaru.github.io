@@ -9,7 +9,7 @@ const Experience = () => {
   const recentExperience = data.at(-1);
 
   return (
-    <div className="sm:bg-background flex h-full items-center justify-start gap-1 rounded-xl sm:p-1">
+    <div className="bg-background flex h-full items-center justify-start gap-1 rounded-xl p-1">
       <div className="flex h-full w-24 shrink-0 items-center justify-center rounded-lg sm:w-26 lg:hidden xl:flex">
         <Building2 className="size-8" />
       </div>

@@ -30,7 +30,7 @@ function RouteComponent() {
           <div className="flex h-full w-full flex-col gap-5 pb-8 lg:flex-row lg:pb-0">
             <ScrollShadow
               hideScrollBar
-              className="relative w-full shrink-0 space-y-2.5 p-2 sm:p-0 lg:w-[40%] lg:pb-14"
+              className="relative w-full shrink-0 space-y-3 p-3 sm:space-y-2.5 sm:p-0 lg:w-[40%] lg:pb-14"
             >
               <FloatingActionBar />
               <Header />

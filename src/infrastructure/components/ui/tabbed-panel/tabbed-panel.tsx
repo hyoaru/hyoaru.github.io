@@ -82,7 +82,7 @@ export const TabbedPanel = () => {
           key={`panel-${tab.id}`}
           id={tab.id}
         >
-          <div className="bg-background pattern-dots h-full rounded-lg p-1 sm:p-5">
+          <div className="bg-background pattern-dots h-full rounded-lg p-4 sm:p-5">
             <AsyncBoundary>
               <tab.panel />
             </AsyncBoundary>
