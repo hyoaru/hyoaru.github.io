@@ -4,7 +4,7 @@ import {
   RecentExperience,
   Technologies,
 } from "@/infrastructure/components/profile";
-import { Filler, TAB_IDS, TabbedPanel } from "@/infrastructure/components/ui";
+import { TAB_IDS, TabbedPanel } from "@/infrastructure/components/ui";
 import { ScrollShadow } from "@heroui/react";
 import { createFileRoute, stripSearchParams } from "@tanstack/react-router";
 import { z } from "zod";
@@ -27,10 +27,10 @@ function RouteComponent() {
     <>
       <div className="pattern-dots absolute flex h-full w-full items-center justify-center">
         <div className="lg:bg-custom-background max mx-auto h-full max-h-[1366px] w-full max-w-[1920px] rounded-xl bg-transparent p-2 sm:p-4">
-          <div className="flex h-full w-full flex-col gap-5 lg:flex-row">
+          <div className="flex h-full w-full flex-col gap-5 pb-8 lg:flex-row lg:pb-0">
             <ScrollShadow
               hideScrollBar
-              className="relative w-full shrink-0 space-y-2.5 p-2 sm:p-0 lg:w-[40%]"
+              className="relative w-full shrink-0 space-y-2.5 p-2 sm:p-0 lg:w-[40%] lg:pb-14"
             >
               <FloatingActionBar />
               <Header />
@@ -42,16 +42,10 @@ function RouteComponent() {
               </div>
               <GitActivity />
               <div className="hidden lg:block">
-                <Filler className="h-14" />
-              </div>
-              <div className="hidden lg:block">
                 <Footer />
               </div>
             </ScrollShadow>
             <TabbedPanel />
-            <div className="lg:hidden">
-              <Filler className="h-8 shrink-0" />
-            </div>
           </div>
         </div>
       </div>

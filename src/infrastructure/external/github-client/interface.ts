@@ -16,6 +16,11 @@ export interface Event {
   actor: Actor;
   repository: Repository;
   createdAt: Date;
+  payload?: {
+    ref?: string;
+    size?: number;
+    commits?: Array<{ sha: string; message: string }>;
+  };
 }
 
 export interface User {
@@ -34,8 +39,14 @@ export interface Contribution {
   level: number;
 }
 
+export interface Commit {
+  sha: string;
+  message: string;
+}
+
 export interface GithubClient {
   getUserEvents(username: string): Promise<Event[]>;
   getUserInformation(username: string): Promise<User>;
   getUserContributions(username: string): Promise<Contribution[]>;
+  getLatestCommit(repository: string, branch: string | null): Promise<Commit | null>;
 }

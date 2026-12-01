@@ -17,6 +17,24 @@ type GitRecentCommitTileProps = {
   variant?: "compact" | "default";
 };
 
+const relativeFrom = (date: Date): string => {
+  const seconds = Math.round((date.getTime() - Date.now()) / 1000);
+  const units: Array<[Intl.RelativeTimeFormatUnit, number]> = [
+    ["year", 31_536_000],
+    ["month", 2_592_000],
+    ["week", 604_800],
+    ["day", 86_400],
+    ["hour", 3_600],
+    ["minute", 60],
+  ];
+  const formatter = new Intl.RelativeTimeFormat("en", { numeric: "auto" });
+  for (const [unit, secondsPerUnit] of units) {
+    const value = Math.trunc(seconds / secondsPerUnit);
+    if (Math.abs(value) >= 1) return formatter.format(value, unit);
+  }
+  return "just now";
+};
+
 export const GitRecentCommitTile = ({
   variant = "default",
 }: GitRecentCommitTileProps) => {
@@ -43,14 +61,23 @@ export const GitRecentCommitTile = ({
             {"Github ･ recent commit"}
           </ActivityTile.ContentHeader>
           <ActivityTile.ContentBody className="text-center sm:text-start">
-            {data.repository}
+            {data.sha ? (
+              <a
+                href={`https://github.com/${data.repository}/commit/${data.sha}`}
+                target="_blank"
+                rel="noreferrer"
+                className="hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-current"
+              >
+                {data.message ?? data.repository}
+              </a>
+            ) : (
+              data.message ?? data.repository
+            )}
           </ActivityTile.ContentBody>
           <ActivityTile.ContentFooter>
-            {data.createdAt.toLocaleDateString("en-US", {
-              month: "long",
-              day: "numeric",
-              year: "numeric",
-            })}
+            {data.repository}
+            {data.branch ? ` ･ ${data.branch}` : ""}
+            {` ･ ${relativeFrom(data.createdAt)}`}
           </ActivityTile.ContentFooter>
         </ActivityTile.Content>
       </ActivityTile>

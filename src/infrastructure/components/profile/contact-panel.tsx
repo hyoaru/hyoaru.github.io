@@ -98,7 +98,7 @@ export const ContactPanel = () => {
       <ScrollShadow hideScrollBar className="h-full min-h-0">
         <div className="bg-default/40 relative rounded-lg">
           <div className="bg-accent absolute -top-1.5 -right-1.5 rounded-xl p-1.5">
-            <div className="border-accent absolute inset-0 m-auto animate-ping rounded-xl border" />
+            <div className="border-accent absolute inset-0 m-auto rounded-xl border motion-safe:animate-ping" />
             <MessagesSquare className="dark:text-foreground text-background relative top-0.5 right-0.5 scale-80" />
           </div>
 

@@ -16,6 +16,9 @@ export const PersonalImage = ({
           className,
         )}
         src={personalImage}
+        alt=""
+        loading="lazy"
+        decoding="async"
       />
 
       <div className="absolute right-[38%] bottom-[38%]">

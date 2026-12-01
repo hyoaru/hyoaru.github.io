@@ -1,5 +1,11 @@
 import axios from "axios";
-import type { Contribution, Event, GithubClient, User } from "./interface";
+import type {
+  Commit,
+  Contribution,
+  Event,
+  GithubClient,
+  User,
+} from "./interface";
 
 type HttpActor = {
   id: number;
@@ -19,6 +25,11 @@ type HttpEvent = {
   actor: HttpActor;
   repo: HttpRepository;
   created_at: string;
+  payload?: {
+    ref?: string;
+    size?: number;
+    commits?: Array<{ sha: string; message: string }>;
+  };
 };
 
 export type HttpUser = {
@@ -62,6 +73,16 @@ export class HttpGithubClient implements GithubClient {
         url: event.repo.url,
       },
       createdAt: new Date(event.created_at),
+      payload: event.payload
+        ? {
+            ref: event.payload.ref,
+            size: event.payload.size,
+            commits: (event.payload.commits ?? []).map((commit) => ({
+              sha: commit.sha,
+              message: commit.message,
+            })),
+          }
+        : undefined,
     }));
 
     return events;
@@ -81,6 +102,26 @@ export class HttpGithubClient implements GithubClient {
       createdAt: new Date(data.created_at),
       updatedAt: data.updated_at,
     };
+  }
+
+  public async getLatestCommit(
+    repository: string,
+    branch: string | null,
+  ): Promise<Commit | null> {
+    try {
+      const { data } = await axios.get<
+        Array<{ sha: string; commit: { message: string } }>
+      >(
+        `https://api.github.com/repos/${repository}/commits?per_page=1${branch ? `&sha=${branch}` : ""}`,
+      );
+
+      const latest = data[0];
+      if (!latest) return null;
+
+      return { sha: latest.sha, message: latest.commit.message };
+    } catch {
+      return null;
+    }
   }
 
   public async getUserContributions(username: string): Promise<Contribution[]> {

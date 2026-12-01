@@ -53,7 +53,7 @@ export const CareerPanel = () => {
                       <>
                         {" "}
                         <span className="bg-success relative inline-block size-2 rounded-full align-middle">
-                          <span className="border-success absolute inset-0 m-auto animate-ping rounded-full border"></span>
+                          <span className="border-success absolute inset-0 m-auto rounded-full border motion-safe:animate-ping"></span>
                         </span>{" "}
                       </>
                     ) : (

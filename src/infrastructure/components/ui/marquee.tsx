@@ -45,6 +45,7 @@ export function Marquee({
                 "animate-marquee flex-row": !vertical,
                 "animate-marquee-vertical flex-col": vertical,
                 "group-hover:[animation-play-state:paused]": pauseOnHover,
+                "motion-reduce:[animation-play-state:paused]": true,
                 "[animation-direction:reverse]": reverse,
               },
               classNames?.container,

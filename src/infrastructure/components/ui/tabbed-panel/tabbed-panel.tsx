@@ -57,9 +57,9 @@ export const TabbedPanel = () => {
         });
       }}
     >
-      <Tabs.ListContainer className="bg-default h-fit shrink-0 rounded-xl">
+      <Tabs.ListContainer className="bg-default h-fit max-w-full shrink-0 overflow-x-auto rounded-xl">
         <Tabs.List
-          aria-label="Options"
+          aria-label="Portfolio sections"
           className="*:data-[selected=true]:dark:text-foreground *:data-[selected=true]:text-background *:text-foreground w-max gap-1 rounded-xl *:w-max"
         >
           {tabs.map((tab) => (
@@ -78,7 +78,7 @@ export const TabbedPanel = () => {
 
       {tabs.map((tab) => (
         <Tabs.Panel
-          className="sm:bg-default h-[92vh] min-h-0 rounded-xl p-1 lg:h-full"
+          className="sm:bg-default h-[92dvh] min-h-0 rounded-xl p-1 lg:h-full"
           key={`panel-${tab.id}`}
           id={tab.id}
         >

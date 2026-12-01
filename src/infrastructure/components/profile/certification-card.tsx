@@ -18,7 +18,7 @@ export const CertificationCard = (props: CertificationCardProps) => {
         onClick={() => modal.open()}
         className="group relative w-full cursor-pointer overflow-hidden rounded-xl border transition-all duration-300 ease-in-out"
       >
-        <div className="absolute inset-0 z-[15] m-auto opacity-0 transition-all duration-300 ease-in-out group-hover:animate-pulse group-hover:opacity-100 group-hover:backdrop-blur-sm">
+        <div className="absolute inset-0 z-[15] m-auto opacity-0 transition-all duration-300 ease-in-out motion-safe:group-hover:animate-pulse group-hover:opacity-100 group-hover:backdrop-blur-sm">
           <Eye className="absolute inset-0 m-auto" size={80} />
         </div>
 

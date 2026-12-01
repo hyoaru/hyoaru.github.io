@@ -28,8 +28,7 @@ export const ProfileDesktop = () => {
               <VisitorBadge />
             </AsyncBoundary>
           </div>
-          <div className="h-full"></div>
-          <div className="flex h-[70%] shrink-0 flex-col gap-1">
+          <div className="flex flex-1 flex-col justify-end gap-1 pt-4">
             <AsyncBoundary>
               <GitRecentCommitTile />
             </AsyncBoundary>
@@ -39,8 +38,7 @@ export const ProfileDesktop = () => {
           </div>
         </div>
       </div>
-      <div className="h-8 sm:h-10 lg:h-12"></div>
-      <p className="leading-5">
+      <p className="pt-8 leading-5 sm:pt-10 lg:pt-12">
         A Philippines-based {age}-year-old
         <span className="text-accent font-bold">
           {

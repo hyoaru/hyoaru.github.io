@@ -17,7 +17,7 @@ export const Technologies = () => {
             size="sm"
             className="relative size-7 rounded-full sm:size-8"
           >
-            <div className="absolute inset-0 m-auto animate-ping rounded-full border"></div>
+            <div className="absolute inset-0 m-auto rounded-full border motion-safe:animate-ping"></div>
             <ArrowUpRight />
           </Button>
         </div>

@@ -50,11 +50,27 @@ export class GithubGitRepository implements GitRepository {
       if (!recentPushEvent)
         throw new GitRepositoryNoRecentCommitError(username);
 
+      const commits = recentPushEvent.payload?.commits ?? [];
+      const latest = commits.at(-1);
+      const branch =
+        recentPushEvent.payload?.ref?.replace(/^refs\/heads\//, "") ?? null;
+      const repository = recentPushEvent.repository.name;
+
+      // The events feed omits commit details, so fetch the tip directly.
+      // A failure here degrades to the event data, never to an error.
+      const tip = await this.githubClient.getLatestCommit(repository, branch);
+
       return new GitCommit({
         id: recentPushEvent.id,
         username: recentPushEvent.actor.username,
         createdAt: recentPushEvent.createdAt,
-        repository: recentPushEvent.repository.name,
+        repository,
+        message:
+          tip?.message.split("\n")[0].trim() ||
+          latest?.message.split("\n")[0].trim() ||
+          null,
+        branch,
+        sha: tip?.sha ?? latest?.sha ?? null,
       });
     } catch (error) {
       if (error instanceof GitRepositoryError) {

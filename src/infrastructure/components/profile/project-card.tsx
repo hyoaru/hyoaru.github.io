@@ -23,9 +23,18 @@ export const ProjectCard = (props: ProjectCardProps) => {
     <>
       <div
         onClick={() => modal.open()}
-        className="group relative w-full cursor-pointer overflow-hidden rounded-xl border transition-all duration-300 ease-in-out"
+        onKeyDown={(e) => {
+          if (e.key === "Enter" || e.key === " ") {
+            e.preventDefault();
+            modal.open();
+          }
+        }}
+        role="button"
+        tabIndex={0}
+        aria-haspopup="dialog"
+        className="group relative w-full cursor-pointer overflow-hidden rounded-xl border transition-all duration-300 ease-in-out focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-current"
       >
-        <div className="absolute inset-0 z-15 m-auto opacity-0 transition-all duration-300 ease-in-out group-hover:animate-pulse group-hover:opacity-100 group-hover:backdrop-blur-sm">
+        <div className="absolute inset-0 z-15 m-auto opacity-0 transition-all duration-300 ease-in-out motion-safe:group-hover:animate-pulse group-hover:opacity-100 group-hover:backdrop-blur-sm">
           <Eye className="absolute inset-0 m-auto" size={80} />
         </div>
 
@@ -33,6 +42,8 @@ export const ProjectCard = (props: ProjectCardProps) => {
           className="aspect-3/2 w-full scale-105 object-cover"
           src={props.imageUrl}
           alt={props.title}
+          loading="lazy"
+          decoding="async"
         />
 
         <div className="absolute inset-x-0 bottom-0 z-20 flex flex-col gap-1 bg-linear-to-t from-black/80 via-black/40 to-transparent p-3 pt-10">
@@ -70,6 +81,8 @@ export const ProjectCard = (props: ProjectCardProps) => {
                 className="mt-4 rounded-xl border object-cover"
                 src={props.imageUrl}
                 alt={props.title}
+                loading="lazy"
+                decoding="async"
               />
               <div className="mt-4 flex flex-wrap items-center gap-1">
                 {props.tags.map((tag) => (
