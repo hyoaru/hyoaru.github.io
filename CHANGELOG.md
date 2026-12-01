@@ -1,3 +1,10 @@
+## [3.6.5](https://github.com/hyoaru/hyoaru.github.io/compare/v3.6.4...v3.6.5) (2026-12-01)
+
+
+### Bug Fixes
+
+* lay out git calendar caption in normal flow ([18663d1](https://github.com/hyoaru/hyoaru.github.io/commit/18663d17424920688bdef5004ca7d35e52ff938c))
+
 ## [3.6.4](https://github.com/hyoaru/hyoaru.github.io/compare/v3.6.3...v3.6.4) (2026-12-01)
 
 
