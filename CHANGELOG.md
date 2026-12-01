@@ -1,3 +1,10 @@
+## [3.6.4](https://github.com/hyoaru/hyoaru.github.io/compare/v3.6.3...v3.6.4) (2026-12-01)
+
+
+### Bug Fixes
+
+* unify mobile tab strip with panel background ([c75902d](https://github.com/hyoaru/hyoaru.github.io/commit/c75902d88966925472380c3983f3c183f9608203))
+
 ## [3.6.3](https://github.com/hyoaru/hyoaru.github.io/compare/v3.6.2...v3.6.3) (2026-12-01)
 
 
