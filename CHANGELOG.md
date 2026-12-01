@@ -1,3 +1,11 @@
+## [3.6.1](https://github.com/hyoaru/hyoaru.github.io/compare/v3.6.0...v3.6.1) (2026-12-01)
+
+
+### Bug Fixes
+
+* eager-load above-fold portrait image ([453f1fd](https://github.com/hyoaru/hyoaru.github.io/commit/453f1fd53bb2a1ff691d41853565387af2431bcb))
+* sync career history with resume ([d3df0e6](https://github.com/hyoaru/hyoaru.github.io/commit/d3df0e6a0d806e7c3acaab3a46394cac0e7ec8f0))
+
 # [3.6.0](https://github.com/hyoaru/hyoaru.github.io/compare/v3.5.6...v3.6.0) (2026-12-01)
 
 
