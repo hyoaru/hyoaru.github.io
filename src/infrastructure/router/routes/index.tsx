@@ -27,10 +27,10 @@ function RouteComponent() {
     <>
       <div className="pattern-dots absolute flex h-full w-full items-center justify-center">
         <div className="lg:bg-custom-background max mx-auto h-full max-h-[1366px] w-full max-w-[1920px] rounded-xl bg-transparent p-2 sm:p-4">
-          <div className="flex h-full w-full flex-col gap-5 pb-8 lg:flex-row lg:pb-0">
+          <div className="flex h-full w-full flex-col gap-3 pb-8 lg:flex-row lg:gap-5 lg:pb-0">
             <ScrollShadow
               hideScrollBar
-              className="relative w-full shrink-0 space-y-3 p-3 sm:space-y-2.5 sm:p-0 lg:w-[40%] lg:pb-14"
+              className="relative w-full shrink-0 space-y-3 p-3 pb-0 sm:space-y-2.5 sm:p-0 lg:w-[40%] lg:pb-14"
             >
               <FloatingActionBar />
               <Header />

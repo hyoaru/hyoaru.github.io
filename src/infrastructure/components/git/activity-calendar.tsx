@@ -38,7 +38,7 @@ export const GitActivityCalendar = () => {
   };
 
   return (
-    <div className="relative flex h-full w-max flex-col items-start justify-center rounded-lg p-3">
+    <div className="relative flex h-full w-max flex-col items-start justify-center rounded-lg py-3 sm:px-3">
       <ActivityCalendar
         data={filteredContributions}
         theme={customTheme}

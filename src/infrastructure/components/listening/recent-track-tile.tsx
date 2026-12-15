@@ -6,7 +6,7 @@ import { ActivityTile } from "../ui";
 const slots = {
   content: {
     variant: {
-      compact: "items-center ",
+      compact: "items-center px-2",
       default: "items-start",
     },
   },

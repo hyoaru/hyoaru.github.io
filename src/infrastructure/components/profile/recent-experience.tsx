@@ -17,7 +17,10 @@ const Experience = () => {
         <p className="text-accent xs:text-sm text-xs font-bold sm:text-base">
           {recentExperience?.title}
         </p>
-        <p className="text-xs sm:text-sm">{recentExperience?.organization}</p>
+        <p className="text-xs sm:text-sm">
+          {recentExperience?.organization}
+          {recentExperience?.country ? ` · ${recentExperience.country}` : ""}
+        </p>
       </div>
     </div>
   );
