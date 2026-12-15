@@ -38,7 +38,10 @@ const ActivityTileContent = ({
   ...rest
 }: React.ComponentPropsWithoutRef<"div">) => (
   <div
-    className={cn("flex w-full flex-col items-start justify-center", className)}
+    className={cn(
+      "flex w-full min-w-0 flex-col items-start justify-center",
+      className,
+    )}
     {...rest}
   >
     {children}
@@ -60,8 +63,14 @@ const ActivityTileContentBody = ({
   className,
   ...rest
 }: React.ComponentPropsWithoutRef<"div">) => (
-  <p className={cn("w-[80%] truncate text-xs font-bold", className)} {...rest}>
-    {children}
+  <p
+    className={cn(
+      "flex w-[80%] min-w-0 justify-center text-xs font-bold sm:justify-start",
+      className,
+    )}
+    {...rest}
+  >
+    <span className="truncate">{children}</span>
   </p>
 );
 
@@ -70,8 +79,14 @@ const ActivityTileContentFooter = ({
   className,
   ...rest
 }: React.ComponentPropsWithoutRef<"div">) => (
-  <p className={cn("text-2xs truncate", className)} {...rest}>
-    {children}
+  <p
+    className={cn(
+      "text-2xs flex w-full min-w-0 justify-center sm:justify-start",
+      className,
+    )}
+    {...rest}
+  >
+    <span className="truncate">{children}</span>
   </p>
 );
 
