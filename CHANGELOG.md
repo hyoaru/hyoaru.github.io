@@ -1,3 +1,10 @@
+## [3.7.2](https://github.com/hyoaru/hyoaru.github.io/compare/v3.7.1...v3.7.2) (2026-12-15)
+
+
+### Bug Fixes
+
+* mobile rail polish — transparent cards and commit tile ellipsis ([fc41d3d](https://github.com/hyoaru/hyoaru.github.io/commit/fc41d3dab1f2b30386406728583e449e70687570))
+
 ## [3.7.1](https://github.com/hyoaru/hyoaru.github.io/compare/v3.7.0...v3.7.1) (2026-12-15)
 
 
