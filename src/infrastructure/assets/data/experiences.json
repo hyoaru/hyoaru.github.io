@@ -219,13 +219,14 @@
   },
   {
     "organization": "VC-backed Stealth",
-    "title": "LabVIEW Software Engineer",
-    "summary": "Architecting an automated hydrogen sensor qualification bench on the LabVIEW Actor Framework — commanding sensors over Modbus, sampling alarm and analog outputs through NI-DAQmx, and logging every run for quality assurance.",
+    "title": "Software Engineer",
+    "summary": "Architecting an automated hydrogen sensor qualification bench using actor model programming on the LabVIEW Actor Framework — commanding sensors over Modbus, sampling alarm and analog outputs through NI-DAQmx, and logging every run for quality assurance.",
     "country": "United States",
     "started_at": "2026-06",
     "ended_at": null,
     "technologies": [
       "LabVIEW",
+      "Actor Model Programming",
       "LabVIEW Actor Framework",
       "Modbus",
       "NI-DAQmx",
@@ -233,9 +234,9 @@
       "Grafana"
     ],
     "highlights": [
-      "Architected an automated hydrogen sensor test bench on the LabVIEW Actor Framework, verifying sensor outputs over Modbus and NI-DAQmx with a test session and historian actor per channel.",
-      "Orchestrated each test cycle as a saga over asynchronous event-driven messages, gating comm, gas, and report stages on per-channel results with compensation to idle.",
-      "Instrumented every run end to end with a composite historian recording per-channel readings to InfluxDB, surfaced in Grafana dashboards for QA."
+      "Architecting an automated hydrogen sensor test bench using actor model programming on the LabVIEW Actor Framework, verifying sensor outputs over Modbus and NI-DAQmx with a test session and historian actor per channel.",
+      "Orchestrating each test cycle as a saga over asynchronous event-driven messages, gating comm, gas, and report stages on per-channel results with compensation to idle.",
+      "Instrumenting every run end to end with a composite historian recording per-channel readings to InfluxDB, surfaced in Grafana dashboards for QA."
     ]
   }
 ]
