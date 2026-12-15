@@ -1,3 +1,15 @@
+## [3.7.1](https://github.com/hyoaru/hyoaru.github.io/compare/v3.7.0...v3.7.1) (2026-12-15)
+
+
+### Bug Fixes
+
+* retitle stealth role to Software Engineer and highlight actor model programming ([934537c](https://github.com/hyoaru/hyoaru.github.io/commit/934537c34da03bbbab9b176537dbc8d3a05b0f65))
+
+
+### Reverts
+
+* Revert "feat: single-page portfolio with anchor navigation" ([b84ab8d](https://github.com/hyoaru/hyoaru.github.io/commit/b84ab8de9c9424890705289619af9088efc75822))
+
 ## [3.7.1](https://github.com/hyoaru/hyoaru.github.io/compare/v3.7.0...v3.7.1) (2026-12-01)
 
 
